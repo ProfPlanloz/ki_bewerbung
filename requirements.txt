@@ -1,0 +1,10 @@
+# Externe Abhängigkeiten der Karriere-Suite
+# Installation: pip install -r requirements.txt
+#
+# Hinweis: tkinter ist Teil der Python-Standardbibliothek und kann nicht über pip
+# installiert werden. Unter Linux ggf. das Systempaket nachinstallieren:
+#   sudo apt install python3-tk   (Debian/Ubuntu)
+
+requests>=2.28
+Pillow>=9.0
+reportlab>=3.6
